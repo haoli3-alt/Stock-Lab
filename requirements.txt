@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+requests
+beautifulsoup4
+plotly
+yfinance
+python-dateutil
+transformers
+torch
+python-dotenv
